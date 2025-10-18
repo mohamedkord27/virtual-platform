@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beneficiaries - Social Support Unit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Manage Beneficiaries</h1>
+      <nav>
+        <a href="home.html" class="nav-link">Home</a>
+        <a class="nav-link" href="appointments.html" class="nav-link"
+          >Appointments</a
+        >
+        <a class="nav-link" href="beneficiaries.html" class="nav-link active"
+          >Beneficiaries</a
+        >
+        <a class="nav-link" href="chat.html" class="nav-link">Live Chat</a>
+        <button id="logoutBtn">Logout</button>
+      </nav>
+    </header>
+
+    <main>
+      <form id="beneficiaryForm" class="form-section">
+        <h2>Add New Beneficiary</h2>
+        <label>Full Name</label>
+        <input type="text" id="bname" required />
+
+        <label>Age</label>
+        <input type="number" id="bage" required />
+
+        <label>Contact Number</label>
+        <input type="text" id="bcontact" required />
+
+        <button type="submit">Add Beneficiary</button>
+      </form>
+
+      <section class="list-section">
+        <h2>Beneficiary List</h2>
+        <div class="table-responsive">
+          <table id="beneficiaryTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Contact</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

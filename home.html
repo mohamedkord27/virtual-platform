@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Social Support Unit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Social Support Virtual Platform</h1>
+      <nav>
+        <a href="home.html" class="nav-link active">Home</a>
+        <a href="appointments.html" class="nav-link">Appointments</a>
+        <a href="beneficiaries.html" class="nav-link">Beneficiaries</a>
+        <a href="chat.html" class="nav-link">Live Chat</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle Theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button id="logoutBtn">Logout</button>
+      </nav>
+    </header>
+
+    <main class="home-container">
+      <section class="intro">
+        <h2>Welcome!</h2>
+        <p>
+          This virtual platform connects beneficiaries with social specialists
+          remotely. You can manage appointments, beneficiaries, and communicate
+          directly with specialists.
+        </p>
+        <img
+          src="https://www.oneclearmessage.com/wp-content/uploads/2014/04/Social-support.jpg"
+          alt="Social Support"
+          class="home-img"
+        />
+      </section>
+
+      <section class="stats">
+        <div class="card">
+          <h3>Total Beneficiaries</h3>
+          <p id="beneficiaryCount">0</p>
+        </div>
+        <div class="card">
+          <h3>Upcoming Appointments</h3>
+          <p id="appointmentCount">0</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
